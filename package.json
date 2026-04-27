@@ -1,0 +1,13 @@
+{
+  "name": "nexus-ghl-webhook",
+  "version": "1.0.0",
+  "description": "Instantly to GoHighLevel Webhook Bridge",
+  "main": "instantly_to_ghl_webhook.js",
+  "scripts": {
+    "start": "node instantly_to_ghl_webhook.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.2"
+  }
+}
